@@ -1,4 +1,3 @@
-# holiday-lights2
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,14 +11,12 @@
       margin: 0;
       padding: 20px;
     }
-
     h1 {
       text-align: center;
       color: #c0392b;
       font-size: 2em;
       margin-bottom: 20px;
     }
-
     .house {
       background: white;
       border-radius: 12px;
@@ -27,23 +24,19 @@
       margin-bottom: 20px;
       box-shadow: 0 3px 8px rgba(0,0,0,0.15);
     }
-
     .house img {
       width: 100%;
       border-radius: 10px;
       margin-bottom: 10px;
     }
-
     .address {
       font-size: 1.1em;
       font-weight: bold;
     }
-
     .desc {
       color: #555;
       margin: 5px 0 10px;
     }
-
     .btn {
       display: inline-block;
       padding: 10px 14px;
@@ -53,7 +46,6 @@
       border-radius: 8px;
       font-weight: bold;
     }
-
     .btn:hover {
       background: #219150;
     }
@@ -69,7 +61,6 @@
     <img src="images/house1.jpg" alt="House Img">
     <div class="address">123 Holiday House1</div>
     <div class="desc">Music and many Inflatables!</div>
-
     <a class="btn" 
        href="https://maps.app.goo.gl/NzgR497UezYJ1EGj6"> <!--Switch this link for Holiday House-->
       Get Directions
